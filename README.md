@@ -30,3 +30,12 @@ rpds-py==0.27.0
 ### Run any *_frontend.py with the help of streamlit
 
 streamlit run *_frontend.py
+
+
+#### Create a .env file and store config variable in to get refer in code.
+
+OPENAI_API_KEY= ""
+LANGCHAIN_TRACING_V2=true
+LANGCHAIN_ENDPOINT='https://api.smith.langchain.com'
+LANGCHAIN_API_KEY=''
+LANGCHAIN_PROJECT='chatbot-project'
